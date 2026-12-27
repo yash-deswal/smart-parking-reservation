@@ -33,3 +33,10 @@ build/
 .vscode/
 
 jenkins-docker/
+
+### Secrets ###
+.env
+.env.*
+!.env.example
+# frontend/.env only holds the public API URL
+!frontend/.env
