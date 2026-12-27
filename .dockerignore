@@ -5,3 +5,5 @@
 target/*.original
 README.md
 HELP.md
+.env
+.env.*
